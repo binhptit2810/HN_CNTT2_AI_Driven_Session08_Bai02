@@ -2,7 +2,7 @@
 
 Mức AI: AI-2 khi làm việc với agent (hỏi đáp, lập plan); AI-0 khi duyệt spec và plan.
 
-- Họ tên: Sinh viên AIDD
+- Họ tên: Đặng Thanh Bình
 - Lớp: HN_CNTT2
 - Bản Antigravity (ghi như IDE hiển thị ở mục thông tin phiên bản; không thấy thì ghi "không thấy"): không thấy
 - Preset quyền đang dùng (Request Review, Auto hoặc Turbo): Request Review
